@@ -1,3 +1,4 @@
 function username(){
-    alert("Nama Lengkap: Sofia andini \nHobi: gitar \nUmur: 18 \nNama Sekolah: Smk Media Karya \nTTL: Bekasi 11 oktober 2007 ");
+    alert("Nama Lengkap: Zahra eka \nHobi: ngegame \nUmur: 18 \nNama Sekolah: Smk Media Karya \nTTL: jakarta 22 desember 2007 ");
 }
+
